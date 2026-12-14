@@ -24,7 +24,9 @@ Each `gk-run-*` release has `gk-run-<target>.tar.gz`, `gk-anvil-<target>.tar.gz`
 
 [`packages/npx-gk`](packages/npx-gk) is the [`gas-killer`](https://www.npmjs.com/package/gas-killer) npm package: `npx gas-killer <args>` runs this installer on first use, then `gk`. Pushing a `gk-npm-v<version>` tag stages a new version with npm trusted publishing (see [`npm-publish.yml`](.github/workflows/npm-publish.yml)); it goes live only after a maintainer runs `npm stage approve`.
 
-Only repo admins can create `gk-run-*` and `gk-npm-v*` tags, and `main` takes changes only through pull requests: every install runs what this repo publishes.
+The package downloads `install-gk.sh` straight from this repo's `main`. `curl -fsSL https://gaskiller.xyz/bash | sh` gets the same file through a redirect served by the Gas Killer website, so that route also depends on the site's deploys.
+
+Only repo admins can create `gk-run-*` and `gk-npm-v*` tags, and `main` takes changes only through pull requests.
 
 ## License
 
