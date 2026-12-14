@@ -5,7 +5,7 @@
 #
 # Installs into $GK_HOME (default ~/.gk):
 #   bin/gk-run   the guest executor sidecar, prebuilt for this OS/arch (GitHub release
-#                assets of github.com/gas-killer/gk-releases, sha256-verified)
+#                assets of github.com/gas-killer/toolchain-installer, sha256-verified)
 #   bin/gk-anvil anvil with the gkvm precompile (when the release carries it) — `gk anvil`
 #   bin/gk       the `gk` command: runs solidity-sdk's tools/gk from the forge project you
 #                are in (lib/solidity-sdk after `forge install gas-killer/solidity-sdk`, or
@@ -18,7 +18,7 @@
 #      GK_NO_MODIFY_PATH=1 (don't add $GK_HOME/bin to your shell profile; print the line instead).
 set -eu
 
-REPO="gas-killer/gk-releases"
+REPO="gas-killer/toolchain-installer"
 GK_HOME="${GK_HOME:-$HOME/.gk}"
 BIN="$GK_HOME/bin"
 IMAGE="${GK_TOOLCHAIN_IMAGE:-ghcr.io/gas-killer/gk-toolchain:v1}"

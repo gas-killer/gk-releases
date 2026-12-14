@@ -1,4 +1,4 @@
-# gk-releases
+# toolchain-installer
 
 The Gas Killer `gk` toolchain installer and its prebuilt binaries.
 
