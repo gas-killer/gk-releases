@@ -20,6 +20,12 @@ Prebuilt for x86_64 Linux, aarch64 Linux and arm64 macOS.
 
 Each `gk-run-*` release has `gk-run-<target>.tar.gz`, `gk-anvil-<target>.tar.gz` and `SHA256SUMS`. They are built and published by the `gk-run release` workflow in gas-killer/gas-analyzer. This repo holds no source code; the source archives GitHub attaches to each release contain only this repo's files.
 
+## npm: `npx gas-killer`
+
+[`packages/npx-gk`](packages/npx-gk) is the [`gas-killer`](https://www.npmjs.com/package/gas-killer) npm package: `npx gas-killer <args>` runs this installer on first use, then `gk`. Pushing a `gk-npm-v<version>` tag stages a new version with npm trusted publishing (see [`npm-publish.yml`](.github/workflows/npm-publish.yml)); it goes live only after a maintainer runs `npm stage approve`.
+
+Only repo admins can create `gk-run-*` and `gk-npm-v*` tags, and `main` takes changes only through pull requests: every install runs what this repo publishes.
+
 ## License
 
-[LICENSE-PEER-PRODUCTION](LICENSE-PEER-PRODUCTION), the same license as the source.
+[LICENSE-PEER-PRODUCTION](LICENSE-PEER-PRODUCTION), the same license as the source, except `packages/npx-gk`, whose `package.json` declares `AGPL-3.0-only`.

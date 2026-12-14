@@ -1,0 +1,24 @@
+{
+  "name": "gas-killer",
+  "version": "0.1.1",
+  "description": "Gas Killer's gkvm toolchain launcher: installs gk-run, gk-anvil and gk on first use, then runs gk",
+  "bin": {
+    "gk": "bin/gk.js"
+  },
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gas-killer/gk-releases.git",
+    "directory": "packages/npx-gk"
+  },
+  "files": [
+    "bin"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
